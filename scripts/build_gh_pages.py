@@ -177,6 +177,25 @@ html = f"""<!DOCTYPE html>
     .chart-box {{ width: 100%; min-height: 320px; display: flex; align-items: center; justify-content: center; }}
     .hidden {{ display: none; }}
     .doc-pre {{ background: #f8fafc; color: var(--text); border: 1px solid var(--border); white-space: pre-wrap; line-height: 1.7; }}
+    .header-top {{ display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }}
+    .gh-btn {{
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 14px;
+      border-radius: 8px;
+      background: #0f172a;
+      color: #fff;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      border: 1px solid #334155;
+      transition: all .15s;
+      white-space: nowrap;
+    }}
+    .gh-btn:hover {{ background: #1e293b; border-color: var(--primary); }}
+    .gh-btn-side {{ width: 100%; justify-content: center; background: #1e293b; }}
+    .gh-btn-side:hover {{ background: #334155; }}
   </style>
 </head>
 <body>
@@ -194,11 +213,21 @@ html = f"""<!DOCTYPE html>
       本页面在浏览器端实时运行与 Python 后端一致的 <b>5-Agent 协作流程</b>（Planner → Doc → SQL → Table → Analyst），所有指标与图表均基于真实数据集实时计算。<br/><br/>
       如需接入 DeepSeek / 通义千问等在线大模型 API，请下载仓库运行本地完整版 <code>python web_app.py</code>。
     </div>
+    <a class="gh-btn gh-btn-side" href="https://github.com/zzp-ship/multi-agent-data-qa" target="_blank" rel="noopener noreferrer">
+      <svg height="16" width="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+      访问 GitHub 源码仓库
+    </a>
   </aside>
 
   <main class="main">
     <div class="header">
-      <h1>🤖 基于 Agent 协作的多数据源智能问数系统</h1>
+      <div class="header-top">
+        <h1>🤖 基于 Agent 协作的多数据源智能问数系统</h1>
+        <a class="gh-btn" href="https://github.com/zzp-ship/multi-agent-data-qa" target="_blank" rel="noopener noreferrer">
+          <svg height="16" width="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+          GitHub 仓库
+        </a>
+      </div>
       <p>PlannerAgent 规划路由 → DocAgent 口径检索 / SQLAgent 数据库问数 / TableAgent 表格分析 → AnalystAgent 跨源融合与可视化</p>
     </div>
 
